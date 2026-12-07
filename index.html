@@ -29,7 +29,7 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="updated">Hymn Index &middot; Effective 3 November 2026</p>
+  <p class="updated">Hymn Index &middot; Effective 8 December 2026</p>
 
   <p>
     This policy explains how the <strong>Hymn Index</strong> app handles
@@ -43,7 +43,8 @@
     <strong>The app does not collect, store or share any personal information.</strong>
     There are no accounts, no analytics, no advertising and no third-party
     tracking. The hymn index is bundled inside the app. Tune audio is streamed
-    when you ask for it. There is an optional Give a little page that opens
+    when you ask for it, and your favourites and the tunes you started lately
+    are saved on your phone so they play without a signal. There is an optional Give a little page that opens
     PayPal's own page in your browser. The app never sees what you enter there.
   </p>
 
@@ -58,10 +59,12 @@
     it: your favourite tunes, the tunes you played and the searches you made
     recently, where you left off in a tune, whether you've seen the welcome
     cards, whether you asked for a giving reminder, and 2 numbers that pace the
-    giving page. It also keeps a cache of tune audio, up to about 500 MB, so a
-    tune you've played doesn't download twice. All of this stays in the app's
-    own storage and is never sent to us. Android can clear the cache when your
-    phone runs short of space.
+    giving page. It also keeps tune audio, so a tune doesn't download twice and
+    the tunes you return to play offline: your favourites (up to about 1 GB),
+    the last 50 tunes you started, the tune that will play next, and up to
+    250 MB of other tunes you've played. All of this stays in the app's own
+    storage and is never sent to us. Android's &ldquo;Clear storage&rdquo; for
+    the app removes it.
   </p>
   <p>
     What the app contains is an index: hymn numbers, metres, categories and tune
@@ -109,7 +112,11 @@
   <p>
     Internet access is used only to stream hymn tune audio on demand from a
     content delivery host, Cloudflare R2 object storage. When you tap play, the
-    app asks that host for the relevant audio file.
+    app asks that host for the relevant audio file. It also fetches the whole
+    file of each favourite, each tune you start, and the tune that will play
+    next, so they are ready offline. Each request carries 1 word saying why it
+    was made: you picked the tune, play forever reached it, or it is being kept
+    for offline. That word says nothing about you.
   </p>
   <p>
     As with any request to a server, the hosting provider may record standard
@@ -140,7 +147,9 @@
   <h2>How information is used</h2>
   <p>
     The app does not use personal information for any purpose, because it
-    collects none. Audio requests are used only to deliver the tune you asked for.
+    collects none. Audio requests are used to deliver tunes. The Developer sees
+    only totals from the host's logs, such as how many times each tune was
+    played and in which countries, never who played it.
   </p>
 
   <h2>Data sharing and sale</h2>
@@ -159,7 +168,7 @@
   <h2>Data retention and deletion</h2>
   <p>
     The app holds no personal data, so there is nothing for us to retain or
-    delete. Uninstalling the app removes it, its cached audio, your favourites
+    delete. Uninstalling the app removes it, its saved tune audio, your favourites
     and its settings from your device.
   </p>
   <p>
