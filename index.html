@@ -52,7 +52,8 @@
   <p>
     <strong>None.</strong> The app does not ask for, gather or transmit anything
     personal or identifying. It does not reach your contacts, location, files,
-    microphone, camera or device identifiers.
+    camera or device identifiers. It uses the microphone only while you hum a
+    tune to find it, as set out below, and keeps none of the sound.
   </p>
   <p>
     The app keeps a few things on your own device so it works the way you left
@@ -73,7 +74,7 @@
 
   <h2>Permissions</h2>
   <p>
-    The app has 9 Android permissions. Two are for streaming: internet
+    The app has 10 Android permissions. Two are for streaming: internet
     access (<code>INTERNET</code>) and a check on network connectivity
     (<code>ACCESS_NETWORK_STATE</code>). Three let a tune keep playing when the
     app is in the background: <code>FOREGROUND_SERVICE</code>,
@@ -84,11 +85,24 @@
     phone restarts. <code>BIND_GET_INSTALL_REFERRER_SERVICE</code> lets the app
     ask the Play Store app on your phone, once after install, whether you came
     from a shared tune link, so it can open that tune. The answer stays on your
-    phone. The last, <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>, is
+    phone. <code>RECORD_AUDIO</code>
+    is for finding a tune by humming it, and has its own section below. The
+    last, <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>, is
     added by the Android libraries the app is built with. It keeps an internal
     message inside the app and grants access to nothing on your device. None of
-    the 9 gives the app your contacts, location, files, microphone, camera or
-    device identifiers.
+    the 10 gives the app your contacts, location, files, camera or device
+    identifiers.
+  </p>
+
+  <h2>Microphone</h2>
+  <p>
+    From version 4.2 you can hum a tune to find it. The microphone permission
+    (<code>RECORD_AUDIO</code>) is asked for the first time you tap
+    &ldquo;Hum it&rdquo;, and everything else in the app works without it. The app
+    listens only while the Hum it button is on. The sound is read in the phone's
+    memory to work out whether the notes go up, down or stay the same, and is then
+    dropped. It is never saved, sent to us or anyone else, or used for anything
+    else.
   </p>
 
   <h2>Reminders, updates and cars</h2>
